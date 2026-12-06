@@ -1,0 +1,19 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor swap and backup files
+*.swp
+*.swo
+*~
+
+# Simulation output
+*.vcd
+*.vvp
+
+# Large EDA run folders and layout backups
+runs/
+*.gds.bak
+
+# Lab 03: submit the output, not the extracted copy of the script.
+/01-linux-git-starter/lab03_archive_and_permissions/run_check.sh

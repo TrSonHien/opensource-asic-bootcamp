@@ -1,0 +1,6 @@
+WARNING count: <replace this with the number>
+ERROR lines:
+<replace this with the first matching line>
+<replace this with the second matching line>
+WNS line:
+<replace this with the complete summary line>
