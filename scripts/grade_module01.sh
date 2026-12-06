@@ -5,7 +5,7 @@ export LC_ALL=C
 # Include hidden entries, and treat a pattern with no matches as an empty list.
 shopt -s dotglob nullglob
 
-if ! repo_root=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd); then
+if ! repo_root=$(CDPATH= cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd); then
     printf '%s\n' 'Could not locate the repository.' >&2
     exit 1
 fi
@@ -13,6 +13,23 @@ module="$repo_root/01-linux-git-starter"
 
 is_regular_file() {
     [[ -f "$1" && ! -L "$1" ]]
+}
+
+check_unexpected_entries() {
+    local folder=$1
+    shift
+    local entry name expected bad=0
+    for entry in "$folder"/*; do
+        name=${entry##*/}
+        # Finder may leave this file behind even when the lab is correct.
+        [[ $name == .DS_Store ]] && continue
+        for expected in "$@"; do
+            [[ $name == "$expected" ]] && continue 2
+        done
+        printf '  Unexpected entry in %s/: %q\n' "${folder##*/}" "$name"
+        bad=1
+    done
+    return "$bad"
 }
 
 check_folder() {
@@ -24,17 +41,14 @@ check_folder() {
     fi
 
     local file bad=0
-    local -a entries=("$folder"/*)
+
     for file in "$@"; do
         if ! is_regular_file "$folder/$file"; then
             printf '  Missing regular file: %s/%s\n' "${folder##*/}" "$file"
             bad=1
         fi
     done
-    if (( ${#entries[@]} != $# )); then
-        printf '  %s/ should contain exactly %s files.\n' "${folder##*/}" "$#"
-        bad=1
-    fi
+    check_unexpected_entries "$folder" "$@" || bad=1
     return "$bad"
 }
 
@@ -46,11 +60,7 @@ check_lab01() {
     fi
 
     local bad=0
-    local -a entries=("$workspace"/*)
-    if (( ${#entries[@]} != 3 )); then
-        printf '%s\n' '  messy_workspace should contain only rtl/, tb/, and logs/. Remove any leftovers, including .tmp files.'
-        bad=1
-    fi
+    check_unexpected_entries "$workspace" rtl tb logs || bad=1
     check_folder "$workspace/rtl" alu.v chip_top.v counter.v mux2.v || bad=1
     check_folder "$workspace/tb" alu_tb.v counter_tb.v mux2_tb.v || bad=1
     check_folder "$workspace/logs" sim.log sta.log synth.log || bad=1
@@ -75,7 +85,9 @@ check_lab02() {
         return 1
     fi
 
-    if ! cmp -s -- "$submission" <(printf 'WARNING count: %s\nERROR lines:\n%s\nWNS line:\n%s\n' \
+    # Strip a Windows carriage return and give each line a newline, even the last.
+    if ! cmp -s -- <(awk '{ sub(/\r$/, ""); print }' "$submission") \
+        <(printf 'WARNING count: %s\nERROR lines:\n%s\nWNS line:\n%s\n' \
         "$warning_count" "$error_lines" "$wns_line"); then
         printf '%s\n' '  Check the counts, full lines, order, and labels in submission.txt.'
         return 1
@@ -88,8 +100,23 @@ check_lab03() {
         printf '%s\n' '  Missing regular file: lab03_output.txt.'
         return 1
     fi
-    if ! grep -Fxq -- 'Congratulations! You completed Lab 03.' "$output"; then
-        printf '%s\n' '  lab03_output.txt is missing the completion message.'
+    local -a lines
+    if ! mapfile -t lines < "$output" || (( ${#lines[@]} != 3 )); then
+        printf '%s\n' '  lab03_output.txt should have three lines: the completion message, date, and safe hostname label.'
+        return 1
+    fi
+    if [[ ${lines[0]} != 'Congratulations! You completed Lab 03.' ]]; then
+        printf '%s\n' '  Check the completion message on the first line of lab03_output.txt.'
+        return 1
+    fi
+    local date_pattern='^Date: ([0-9]{4}-[0-9]{2}-[0-9]{2} [0-9]{2}:[0-9]{2}:[0-9]{2}) [[:graph:]]+$'
+    # Use UTC for validation so the mentor's time zone cannot affect the check.
+    if [[ ! ${lines[1]} =~ $date_pattern ]] || ! date -u -d "${BASH_REMATCH[1]}" > /dev/null 2>&1; then
+        printf '%s\n' '  Check the date on the second line of lab03_output.txt (YYYY-MM-DD HH:MM:SS and a time zone).'
+        return 1
+    fi
+    if [[ ${lines[2]} != 'Hostname: student-linux-box' ]]; then
+        printf '%s\n' '  The third line must be Hostname: student-linux-box. Do not use your real hostname.'
         return 1
     fi
 }

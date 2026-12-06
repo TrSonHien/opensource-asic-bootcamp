@@ -1,5 +1,7 @@
 # 📦 Lab 03: Archives and permissions
 
+**Where to start:** Open the repository root (the folder containing `README.md` and `01-linux-git-starter/`). If you're still in the Lab 02 folder, run `cd ../..` first. Use `pwd` to check where you are. When you finish Lab 03, run `cd ../..` from the Lab 03 folder to return to the root.
+
 ## 📺 Required Pre-Lab Videos
 
 Watch both lessons before extracting the archive.
@@ -45,13 +47,19 @@ ls -l run_check.sh
 cat lab03_output.txt
 ```
 
-Look for an `x` in the permissions. The `./` tells the shell to run the script in the current folder. The output includes a completion message, the current date, and your computer's name (the hostname).
+Look for an `x` in the permissions. The `./` tells the shell to run the script in the current folder. Your output should look like this, with the date, time, and time zone from your run:
 
-> [!IMPORTANT]
-> If your hostname contains personal information, talk to your mentor before pushing it to this public repository.
+```text
+Congratulations! You completed Lab 03.
+Date: 2026-01-15 14:20:05 UTC
+Hostname: student-linux-box
+```
+
+> [!NOTE]
+> `student-linux-box` is a fixed label. The script does not read your real hostname (your computer's name), so leave the label as shown when you submit to this public repository.
 
 ## ✅ Check and submit
 
-1. Check that `lab03_output.txt` has the message, date, and hostname.
+1. Check that `lab03_output.txt` has the completion message, the date, and the fixed label.
 2. From this lab folder, run `git add -- lab03_output.txt`. Stage only the output file. Leave `eda_task.tar.gz` unchanged and don't add the extracted script.
-3. Follow the [Git submission workflow](../../README.md#git-submission-workflow) to review, commit, and push on your student branch.
+3. Follow [Submit your work](../../README.md#submit-your-work) to review, commit, and push on your student branch.

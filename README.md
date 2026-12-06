@@ -30,32 +30,26 @@ A 10-month mentorship for students who have never coded or used Linux. Start at 
 ## 🔀 Git submission workflow
 
 > [!IMPORTANT]
-> **Never push to `main`.** Always pull the starter material from `main`, work on `student/<name>`, and push only your personal branch.
+> **Never push to `main`.** Pull the starter files from `main` before creating your `student/<name>` branch. Do your work and push only on that branch.
 
 A branch is a separate line of work. Replace `alex` below with the name you and your mentor agreed on. Run the commands inside your local copy of this repository.
 
-### 🌱 Create your branch (once)
+<a name="create-your-student-branch"></a>
+
+### 🌱 Create your branch before Lab 01 (once)
 
 ```bash
 git switch main
 git pull --ff-only origin main
 git switch -c student/alex
+git branch --show-current
 ```
 
-### 🔄 Update before a new lab
+Check that the last command shows your `student/` branch. Stay on it for all three labs. In Module 01, if your mentor updates the starter files, ask them how to proceed before switching branches.
 
-Run `git status` first. If you have unfinished edits, finish and commit them on your student branch before switching. Then update your local `main` and bring those changes into your existing branch:
+<a name="submit-your-work"></a>
 
-```bash
-git switch main
-git pull --ff-only origin main
-git switch student/alex
-git merge main
-```
-
-If Git reports a conflict, stop and ask your mentor.
-
-### 📤 Submit your work
+### 📤 Submit your work after each lab
 
 Run `git status` to see what changed. Use the `git add` command in the lab's README to select what goes into the commit. Then review, commit, and push:
 

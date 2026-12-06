@@ -1,5 +1,7 @@
 # 🔎 Lab 02: EDA log hunting
 
+**Where to start:** Open the repository root (the folder containing `README.md` and `01-linux-git-starter/`). If you're still in Lab 01's `messy_workspace/`, run `cd ../../..` first. Use `pwd` to check where you are. Later, from inside the Lab 02 folder, run `cd ../..` to return to the root.
+
 ## 📺 Required Pre-Lab Videos
 
 Watch these three lessons before searching the log.
@@ -14,11 +16,10 @@ Watch these three lessons before searching the log.
 
 `sample_synth_sta.log` imitates what you might see after Yosys turns a circuit description into a list of connected parts and OpenROAD checks its timing. It's a practice log, not a real tool run. Do not edit it.
 
-From the repository root, change to the lab folder. Use `cat` to print the whole log once, then use `head` and `tail` to see just the beginning or end:
+From the repository root, change to the lab folder. Use `head` to see how the tool run starts and `tail` to see how it ends without printing the full log:
 
 ```bash
 cd 01-linux-git-starter/lab02_eda_log_hunting/
-cat sample_synth_sta.log
 head -n 12 sample_synth_sta.log
 tail -n 12 sample_synth_sta.log
 ```
@@ -30,7 +31,7 @@ grep 'INFO' sample_synth_sta.log | head -n 5 > preview.txt
 ```
 
 > [!WARNING]
-> `>` replaces the contents of an existing file. Send output to a scratch file, not the source log or your submission template. Don't commit `preview.txt`.
+> `>` replaces the contents of an existing file. Send output to a scratch file, not the source log or your submission template. Git ignores `preview.txt`.
 
 ## 🎯 Record your findings
 
@@ -40,13 +41,15 @@ Use `grep`, a pipe, and redirection as you search and save results. Fill in `sub
 | --- | --- |
 | `WARNING count:` | The number of lines containing uppercase `WARNING`. Write just the number after the label. |
 | `ERROR lines:` | Every line containing uppercase `ERROR`, directly below the label. Keep the original order and copy each line in full, with no added bullets or line numbers. |
-| `WNS line:` | The exact Worst Negative Slack summary line, directly below the label. It starts with lowercase `wns`. Negative slack means a signal arrived later than required. |
+| `WNS line:` | The exact Worst Negative Slack summary line, directly below the label. It starts with lowercase `wns`. |
 
 > [!TIP]
 > `grep -c` counts matching lines, not individual matches. Searches are case-sensitive unless you add `-i`.
+
+**Ungraded reflection:** For a setup timing check, `slack = required time − arrival time`. If WNS is negative, data on the worst path arrived after its deadline. In one sentence, explain that in your own words in your notes, not in `submission.txt`.
 
 ## ✅ Check and submit
 
 1. Keep the three labels and replace each placeholder. Leave no extra lines. You can edit with `nano submission.txt`: press `Ctrl+O` and `Enter` to save, then `Ctrl+X` to exit. If Nano isn't installed, use a plain text editor.
 2. Read back your answers with `cat submission.txt`. From this lab folder, run `git add -- submission.txt` to stage only the answer file.
-3. Follow the [Git submission workflow](../../README.md#git-submission-workflow) to review, commit, and push on your student branch.
+3. Follow [Submit your work](../../README.md#submit-your-work) to review, commit, and push on your student branch.

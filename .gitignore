@@ -15,5 +15,8 @@ Thumbs.db
 runs/
 *.gds.bak
 
+# Lab 02: the preview is practice, not a submission.
+/01-linux-git-starter/lab02_eda_log_hunting/preview.txt
+
 # Lab 03: submit the output, not the extracted copy of the script.
 /01-linux-git-starter/lab03_archive_and_permissions/run_check.sh
