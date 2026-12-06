@@ -1,47 +1,64 @@
-# Module 01: Linux, the command line, and Git
+# 🐧 Module 01: Linux, the command line, and Git
 
-You will sort files, search a tool log, and run a script from an archive. You do not need Verilog, a chip design tool, or any coding experience for these labs.
+Sort files, search a tool log, and run a script from an archive. You don't need to know Verilog or install any chip design tools for this module.
 
-## Pre-flight checklist
+## ✅ Pre-flight checklist
 
-- [ ] **BACK UP your files before changing disk partitions.** If you are installing Ubuntu alongside Windows (dual boot), copy your important files to another drive and open a few from that drive to check the backup. Keep your BitLocker recovery key somewhere safe and separate from the computer.
-- [ ] **Before partitioning the Windows drive, turn off Windows BitLocker (or Device Encryption) and wait for decryption to finish.** Do not just suspend it. Use [Ubuntu's BitLocker guide](https://ubuntu.com/desktop/docs/en/latest/how-to/turn-off-bitlocker-in-windows/) and [Ubuntu's installation guide](https://ubuntu.com/desktop/docs/en/latest/tutorial/install-ubuntu-desktop/). Never choose **Erase disk** if you want to keep Windows. If the options are unclear or encryption is managed by your school, stop and ask your mentor before touching the partitions. If Linux is already installed, do not repartition for this module.
-- [ ] Boot into Linux and open Terminal. Run `git --version`. If Git is missing on Ubuntu, install it with `sudo apt update` and then `sudo apt install git`. Only use `sudo` for installation, not for the labs.
-- [ ] Set up your GitHub SSH key and clone the repository using the steps below.
+> [!WARNING]
+> **Back up your files before changing any disk partitions.** If you plan to install Ubuntu alongside Windows (dual boot), copy important files to a separate drive and open a few from that drive to check the backup. Save your BitLocker recovery key somewhere safe, separate from the computer.
+>
+> **Before partitioning the Windows drive, turn off BitLocker (or Device Encryption) and wait for decryption to finish.** Suspending it is not enough. Never choose **Erase disk** if you want to keep Windows. If the options are unclear or your school manages encryption, stop and ask your mentor before changing partitions.
 
-## GitHub SSH setup
+- [ ] Boot into Linux. If you still need to set up dual boot, read [Ubuntu's BitLocker guide](https://ubuntu.com/desktop/docs/en/latest/how-to/turn-off-bitlocker-in-windows/) and [Ubuntu's installation guide](https://ubuntu.com/desktop/docs/en/latest/tutorial/install-ubuntu-desktop/). If Linux is already installed, do not repartition for this module.
+- [ ] Open Terminal and run `git --version`. If Git is missing on Ubuntu, run `sudo apt update`, then `sudo apt install git`. Use `sudo` for installation only, not for the labs.
+- [ ] Set up GitHub SSH access, clone the repository, and switch to your student branch.
 
-SSH lets GitHub recognize your computer using a pair of files: a public key you can share with GitHub, and a private key that stays on your computer.
+## 🔑 GitHub SSH setup
 
-1. Run `ls -a ~/.ssh` to check for existing keys. If the folder does not exist, that is fine. If you already have a key, follow [GitHub's guide to checking and reusing keys](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/checking-for-existing-ssh-keys). Do not overwrite a key.
-2. If you need a new key, run `ssh-keygen -t ed25519 -C "your-email@example.com"` with your own email or GitHub no-reply address as the label. Accept the default file name if it is unused and choose a passphrase. If SSH asks for the passphrase later, enter it in your terminal, not in a message.
-3. Run `cat ~/.ssh/id_ed25519.pub` (adjust the name if you used a different key). Copy that line to **GitHub → Settings → SSH and GPG keys → New SSH key**. Copy only the `.pub` file. Never share or commit the private file without `.pub`. If you want the computer to remember the passphrase during your session, follow [GitHub's SSH agent instructions](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent?platform=linux).
-4. Run `ssh -T git@github.com`. If SSH asks whether to trust GitHub, compare the fingerprint with [GitHub's published fingerprints](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/githubs-ssh-key-fingerprints) before typing `yes`. A message beginning `Hi` and naming your GitHub account means it worked, even if the rest of the message says there is no shell access.
-5. Accept your mentor's collaborator invitation if you have not already. You need write access to push your personal branch. Run these commands once to get your local copy:
+SSH lets GitHub recognize your computer using two files: a public key you add to GitHub and a private key that stays on your computer.
+
+> [!IMPORTANT]
+> Copy only the public key (the file ending in `.pub`). Never share or commit the private key. Enter the key's passphrase in your terminal, not in a message.
+
+1. Run `ls -a ~/.ssh` to check for existing keys. It's fine if the folder doesn't exist. If you already have a key, follow [GitHub's guide to checking and reusing keys](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/checking-for-existing-ssh-keys). Do not overwrite a key.
+2. If you need a new key, replace the example email with your own or your GitHub no-reply address, then run `ssh-keygen -t ed25519 -C "your-email@example.com"`. Accept the default filename if it is unused and choose a passphrase.
+3. Run `cat ~/.ssh/id_ed25519.pub` (adjust the name if needed). Copy the output to **GitHub → Settings → SSH and GPG keys → New SSH key**. If you don't want to re-enter the passphrase during your session, follow [GitHub's SSH agent instructions](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent?platform=linux).
+4. Run `ssh -T git@github.com`. If SSH asks whether to trust GitHub, compare the fingerprint with [GitHub's published fingerprints](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/githubs-ssh-key-fingerprints) before typing `yes`. A message beginning with `Hi` and naming your account means it worked, even if it says there is no shell access.
+5. Accept your mentor's collaborator invitation if you haven't already. You need write access to push your branch. Clone the repository and open its folder:
 
    ```bash
    git clone git@github.com:TrSonHien/opensource-asic-bootcamp.git
    cd opensource-asic-bootcamp
    ```
 
-6. Set your Git name and commit email for this repository. Replace both example values. Use the [GitHub no-reply address from your account settings](https://docs.github.com/en/account-and-profile/how-tos/email-preferences/setting-your-commit-email-address) if you want to keep your email private.
+6. Set your Git name and commit email for this repository, replacing both example values. Use [your GitHub no-reply address](https://docs.github.com/en/account-and-profile/how-tos/email-preferences/setting-your-commit-email-address) if you want to keep your email private.
 
    ```bash
    git config user.name "Your Name"
    git config user.email "your-email@example.com"
    ```
 
-   Follow the [Git submission workflow](../README.md#git-submission-workflow) to create and switch to your `student/<name>` branch before changing any lab files.
+   Follow the [Git submission workflow](../README.md#git-submission-workflow) to create and switch to your `student/<name>` branch before editing any files.
 
-## Study guide
+## 📺 Study guide
 
-Open the [Linux lesson playlist](https://www.youtube.com/playlist?list=PLyxSzL3F74878husgCe4IF6iJNSCjYTGq). Look for `Lesson` or `Bài` followed by the lesson number in the video title. **Watch only the lessons listed here and skip the rest.** Do each lab before starting the next stage.
+Watch only the assigned lessons from the [Linux playlist](https://www.youtube.com/playlist?list=PLyxSzL3F74878husgCe4IF6iJNSCjYTGq). Look for `Lesson` or `Bài` followed by the number in the video title. Each lab README starts with its video links. Do the lab before moving to the next stage.
 
-1. **Stage 1:** Watch Lessons **06, 07, and 10** (directory structure, the terminal, and file management). Then do [Lab 01: Workspace cleanup](lab01_workspace_cleanup/README.md).
-2. **Stage 2:** Watch Lessons **12, 13, and 14** (reading files, pipes and redirection, and `grep`). Then do [Lab 02: EDA log hunting](lab02_eda_log_hunting/README.md).
-3. **Stage 3:** Watch Lessons **18 and 30** (archives and file permissions). Then do [Lab 03: Archives and permissions](lab03_archive_and_permissions/README.md).
-4. **Stage 4:** Watch Lesson **39** for Visual Studio Code. You may skim Lessons **19–20** for `vi` exit commands: press `Esc`, then type `:q!` and press `Enter` to quit without saving, or use `:wq` to save and quit. No lab is required.
+| Stage | Lessons to watch | What to do next |
+| :---: | --- | --- |
+| 1 | **06, 07, 10** · Directories, the terminal, and file management | [Lab 01: Workspace cleanup](lab01_workspace_cleanup/README.md) |
+| 2 | **12, 13, 14** · Reading files, redirection, pipes, and `grep` | [Lab 02: EDA log hunting](lab02_eda_log_hunting/README.md) |
+| 3 | **18, 30** · Archives and permissions | [Lab 03: Archives and permissions](lab03_archive_and_permissions/README.md) |
+| 4 | **39** · Visual Studio Code; **19–20** · `vi` (optional) | No lab required |
 
-## Mentor check
+If you try `vi`, press `Esc` before typing `:q!` to quit without saving or `:wq` to save and quit. Press `Enter` to run the command.
 
-On the student's branch, review the changes first, including that the grader itself and the sample log were not edited. From the repository root, run `./scripts/grade_module01.sh`. It reads the checked-out files without running the student's lab script. It reports each lab and exits with status `1` if any check fails or `0` if all pass.
+## 🧪 Mentor check
+
+On the student's branch, first make sure the grader and sample log were not edited. Then run this command from the repository root:
+
+```bash
+./scripts/grade_module01.sh
+```
+
+The grader reads the checked-out files without running the student's lab script. It reports each lab separately and exits with status `0` if all pass or `1` if any check fails.
