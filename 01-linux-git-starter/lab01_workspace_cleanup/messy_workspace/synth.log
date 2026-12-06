@@ -1,0 +1,3 @@
+Practice log: Yosys synthesis
+Read chip_top.v and its source modules.
+Wrote chip_top_netlist.v.

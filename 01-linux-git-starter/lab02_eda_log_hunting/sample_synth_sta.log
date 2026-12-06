@@ -1,0 +1,800 @@
+Practice log: simulated Yosys and OpenROAD output (not a real tool run)
+Design: packet_counter
+Time unit: ns
+[Yosys] INFO: Reading rtl/packet_counter.v.
+[Yosys] INFO: Reading rtl/packet_decode.v.
+[Yosys] INFO: Reading rtl/status_regs.v.
+[Yosys] INFO: Checking the module hierarchy.
+[Yosys] INFO: Top module is packet_counter.
+[Yosys] WARNING: Signal debug_enable is unused in packet_counter.
+[Yosys] INFO: Converting always blocks to logic and registers.
+[Yosys] INFO: Creating a register for status_regs.status_q[0].
+[Yosys] INFO: Creating a register for status_regs.status_q[1].
+[Yosys] INFO: Creating a register for status_regs.status_q[2].
+[Yosys] INFO: Creating a register for status_regs.status_q[3].
+[Yosys] INFO: Creating a register for status_regs.status_q[4].
+[Yosys] INFO: Creating a register for status_regs.status_q[5].
+[Yosys] INFO: Creating a register for status_regs.status_q[6].
+[Yosys] INFO: Creating a register for status_regs.status_q[7].
+[Yosys] INFO: Creating a register for status_regs.status_q[8].
+[Yosys] INFO: Creating a register for status_regs.status_q[9].
+[Yosys] INFO: Creating a register for status_regs.status_q[10].
+[Yosys] INFO: Creating a register for status_regs.status_q[11].
+[Yosys] INFO: Creating a register for status_regs.status_q[12].
+[Yosys] INFO: Creating a register for status_regs.status_q[13].
+[Yosys] INFO: Creating a register for status_regs.status_q[14].
+[Yosys] INFO: Creating a register for status_regs.status_q[15].
+[Yosys] INFO: Creating a register for status_regs.status_q[16].
+[Yosys] INFO: Creating a register for status_regs.status_q[17].
+[Yosys] INFO: Creating a register for status_regs.status_q[18].
+[Yosys] INFO: Creating a register for status_regs.status_q[19].
+[Yosys] INFO: Creating a register for status_regs.status_q[20].
+[Yosys] INFO: Creating a register for status_regs.status_q[21].
+[Yosys] INFO: Creating a register for status_regs.status_q[22].
+[Yosys] INFO: Creating a register for status_regs.status_q[23].
+[Yosys] INFO: Creating a register for status_regs.status_q[24].
+[Yosys] INFO: Creating a register for status_regs.status_q[25].
+[Yosys] INFO: Creating a register for status_regs.status_q[26].
+[Yosys] INFO: Creating a register for status_regs.status_q[27].
+[Yosys] INFO: Creating a register for status_regs.status_q[28].
+[Yosys] INFO: Creating a register for status_regs.status_q[29].
+[Yosys] INFO: Creating a register for status_regs.status_q[30].
+[Yosys] INFO: Creating a register for status_regs.status_q[31].
+[Yosys] INFO: Creating a register for status_regs.status_q[32].
+[Yosys] INFO: Creating a register for status_regs.status_q[33].
+[Yosys] INFO: Creating a register for status_regs.status_q[34].
+[Yosys] INFO: Creating a register for status_regs.status_q[35].
+[Yosys] INFO: Creating a register for status_regs.status_q[36].
+[Yosys] INFO: Creating a register for status_regs.status_q[37].
+[Yosys] INFO: Creating a register for status_regs.status_q[38].
+[Yosys] INFO: Creating a register for status_regs.status_q[39].
+[Yosys] INFO: Creating a register for status_regs.status_q[40].
+[Yosys] INFO: Creating a register for status_regs.status_q[41].
+[Yosys] INFO: Creating a register for status_regs.status_q[42].
+[Yosys] INFO: Creating a register for status_regs.status_q[43].
+[Yosys] INFO: Creating a register for status_regs.status_q[44].
+[Yosys] INFO: Creating a register for status_regs.status_q[45].
+[Yosys] INFO: Creating a register for status_regs.status_q[46].
+[Yosys] INFO: Creating a register for status_regs.status_q[47].
+[Yosys] INFO: Creating a register for status_regs.status_q[48].
+[Yosys] INFO: Creating a register for status_regs.status_q[49].
+[Yosys] INFO: Creating a register for status_regs.status_q[50].
+[Yosys] INFO: Creating a register for status_regs.status_q[51].
+[Yosys] INFO: Creating a register for status_regs.status_q[52].
+[Yosys] INFO: Creating a register for status_regs.status_q[53].
+[Yosys] INFO: Creating a register for status_regs.status_q[54].
+[Yosys] INFO: Creating a register for status_regs.status_q[55].
+[Yosys] INFO: Creating a register for status_regs.status_q[56].
+[Yosys] INFO: Creating a register for status_regs.status_q[57].
+[Yosys] INFO: Creating a register for status_regs.status_q[58].
+[Yosys] INFO: Creating a register for status_regs.status_q[59].
+[Yosys] INFO: Creating a register for status_regs.status_q[60].
+[Yosys] INFO: Creating a register for status_regs.status_q[61].
+[Yosys] INFO: Creating a register for status_regs.status_q[62].
+[Yosys] INFO: Creating a register for status_regs.status_q[63].
+[Yosys] INFO: Creating a register for status_regs.status_q[64].
+[Yosys] INFO: Creating a register for status_regs.status_q[65].
+[Yosys] INFO: Creating a register for status_regs.status_q[66].
+[Yosys] INFO: Creating a register for status_regs.status_q[67].
+[Yosys] INFO: Creating a register for status_regs.status_q[68].
+[Yosys] INFO: Creating a register for status_regs.status_q[69].
+[Yosys] INFO: Creating a register for status_regs.status_q[70].
+[Yosys] INFO: Creating a register for status_regs.status_q[71].
+[Yosys] INFO: Creating a register for status_regs.status_q[72].
+[Yosys] INFO: Creating a register for status_regs.status_q[73].
+[Yosys] INFO: Creating a register for status_regs.status_q[74].
+[Yosys] INFO: Creating a register for status_regs.status_q[75].
+[Yosys] INFO: Creating a register for status_regs.status_q[76].
+[Yosys] INFO: Creating a register for status_regs.status_q[77].
+[Yosys] INFO: Creating a register for status_regs.status_q[78].
+[Yosys] INFO: Creating a register for status_regs.status_q[79].
+[Yosys] INFO: Creating a register for status_regs.status_q[80].
+[Yosys] INFO: Creating a register for status_regs.status_q[81].
+[Yosys] INFO: Creating a register for status_regs.status_q[82].
+[Yosys] INFO: Creating a register for status_regs.status_q[83].
+[Yosys] INFO: Creating a register for status_regs.status_q[84].
+[Yosys] INFO: Creating a register for status_regs.status_q[85].
+[Yosys] INFO: Creating a register for status_regs.status_q[86].
+[Yosys] INFO: Creating a register for status_regs.status_q[87].
+[Yosys] INFO: Creating a register for status_regs.status_q[88].
+[Yosys] INFO: Creating a register for status_regs.status_q[89].
+[Yosys] INFO: Creating a register for status_regs.status_q[90].
+[Yosys] INFO: Creating a register for status_regs.status_q[91].
+[Yosys] INFO: Creating a register for status_regs.status_q[92].
+[Yosys] INFO: Creating a register for status_regs.status_q[93].
+[Yosys] INFO: Creating a register for status_regs.status_q[94].
+[Yosys] INFO: Creating a register for status_regs.status_q[95].
+[Yosys] INFO: Creating a register for status_regs.status_q[96].
+[Yosys] INFO: Creating a register for status_regs.status_q[97].
+[Yosys] INFO: Creating a register for status_regs.status_q[98].
+[Yosys] INFO: Creating a register for status_regs.status_q[99].
+[Yosys] INFO: Creating a register for status_regs.status_q[100].
+[Yosys] INFO: Creating a register for status_regs.status_q[101].
+[Yosys] INFO: Creating a register for status_regs.status_q[102].
+[Yosys] INFO: Creating a register for status_regs.status_q[103].
+[Yosys] INFO: Creating a register for status_regs.status_q[104].
+[Yosys] INFO: Creating a register for status_regs.status_q[105].
+[Yosys] INFO: Creating a register for status_regs.status_q[106].
+[Yosys] INFO: Creating a register for status_regs.status_q[107].
+[Yosys] INFO: Creating a register for status_regs.status_q[108].
+[Yosys] INFO: Creating a register for status_regs.status_q[109].
+[Yosys] INFO: Creating a register for status_regs.status_q[110].
+[Yosys] INFO: Creating a register for status_regs.status_q[111].
+[Yosys] INFO: Creating a register for status_regs.status_q[112].
+[Yosys] INFO: Creating a register for status_regs.status_q[113].
+[Yosys] INFO: Creating a register for status_regs.status_q[114].
+[Yosys] INFO: Creating a register for status_regs.status_q[115].
+[Yosys] INFO: Creating a register for status_regs.status_q[116].
+[Yosys] INFO: Creating a register for status_regs.status_q[117].
+[Yosys] INFO: Creating a register for status_regs.status_q[118].
+[Yosys] INFO: Creating a register for status_regs.status_q[119].
+[Yosys] INFO: Running OPT to simplify the logic.
+[Yosys] WARNING: Removed an unconnected output from packet_decode.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_001.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_002.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_003.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_004.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_005.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_006.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_007.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_008.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_009.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_010.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_011.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_012.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_013.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_014.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_015.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_016.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_017.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_018.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_019.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_020.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_021.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_022.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_023.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_024.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_025.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_026.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_027.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_028.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_029.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_030.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_031.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_032.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_033.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_034.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_035.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_036.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_037.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_038.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_039.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_040.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_041.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_042.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_043.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_044.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_045.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_046.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_047.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_048.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_049.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_050.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_051.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_052.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_053.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_054.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_055.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_056.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_057.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_058.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_059.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_060.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_061.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_062.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_063.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_064.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_065.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_066.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_067.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_068.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_069.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_070.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_071.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_072.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_073.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_074.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_075.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_076.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_077.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_078.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_079.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_080.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_081.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_082.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_083.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_084.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_085.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_086.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_087.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_088.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_089.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_090.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_091.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_092.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_093.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_094.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_095.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_096.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_097.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_098.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_099.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_100.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_101.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_102.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_103.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_104.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_105.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_106.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_107.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_108.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_109.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_110.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_111.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_112.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_113.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_114.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_115.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_116.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_117.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_118.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_119.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_120.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_121.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_122.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_123.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_124.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_125.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_126.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_127.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_128.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_129.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_130.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_131.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_132.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_133.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_134.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_135.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_136.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_137.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_138.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_139.
+[Yosys] INFO: Folding constant inputs at packet_decode/u_gate_140.
+[Yosys] INFO: Mapping registers and logic to the standard-cell library.
+[Yosys] WARNING: Removed the unused debug status register.
+[Yosys] INFO: Mapped decode cell u_decode_001 to NOR2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_002 to INV_X1.
+[Yosys] INFO: Mapped decode cell u_decode_003 to AOI21_X1.
+[Yosys] INFO: Mapped decode cell u_decode_004 to NAND2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_005 to NOR2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_006 to INV_X1.
+[Yosys] INFO: Mapped decode cell u_decode_007 to AOI21_X1.
+[Yosys] INFO: Mapped decode cell u_decode_008 to NAND2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_009 to NOR2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_010 to INV_X1.
+[Yosys] INFO: Mapped decode cell u_decode_011 to AOI21_X1.
+[Yosys] INFO: Mapped decode cell u_decode_012 to NAND2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_013 to NOR2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_014 to INV_X1.
+[Yosys] INFO: Mapped decode cell u_decode_015 to AOI21_X1.
+[Yosys] INFO: Mapped decode cell u_decode_016 to NAND2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_017 to NOR2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_018 to INV_X1.
+[Yosys] INFO: Mapped decode cell u_decode_019 to AOI21_X1.
+[Yosys] INFO: Mapped decode cell u_decode_020 to NAND2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_021 to NOR2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_022 to INV_X1.
+[Yosys] INFO: Mapped decode cell u_decode_023 to AOI21_X1.
+[Yosys] INFO: Mapped decode cell u_decode_024 to NAND2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_025 to NOR2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_026 to INV_X1.
+[Yosys] INFO: Mapped decode cell u_decode_027 to AOI21_X1.
+[Yosys] INFO: Mapped decode cell u_decode_028 to NAND2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_029 to NOR2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_030 to INV_X1.
+[Yosys] INFO: Mapped decode cell u_decode_031 to AOI21_X1.
+[Yosys] INFO: Mapped decode cell u_decode_032 to NAND2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_033 to NOR2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_034 to INV_X1.
+[Yosys] INFO: Mapped decode cell u_decode_035 to AOI21_X1.
+[Yosys] INFO: Mapped decode cell u_decode_036 to NAND2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_037 to NOR2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_038 to INV_X1.
+[Yosys] INFO: Mapped decode cell u_decode_039 to AOI21_X1.
+[Yosys] INFO: Mapped decode cell u_decode_040 to NAND2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_041 to NOR2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_042 to INV_X1.
+[Yosys] INFO: Mapped decode cell u_decode_043 to AOI21_X1.
+[Yosys] INFO: Mapped decode cell u_decode_044 to NAND2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_045 to NOR2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_046 to INV_X1.
+[Yosys] INFO: Mapped decode cell u_decode_047 to AOI21_X1.
+[Yosys] INFO: Mapped decode cell u_decode_048 to NAND2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_049 to NOR2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_050 to INV_X1.
+[Yosys] INFO: Mapped decode cell u_decode_051 to AOI21_X1.
+[Yosys] INFO: Mapped decode cell u_decode_052 to NAND2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_053 to NOR2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_054 to INV_X1.
+[Yosys] INFO: Mapped decode cell u_decode_055 to AOI21_X1.
+[Yosys] INFO: Mapped decode cell u_decode_056 to NAND2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_057 to NOR2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_058 to INV_X1.
+[Yosys] INFO: Mapped decode cell u_decode_059 to AOI21_X1.
+[Yosys] INFO: Mapped decode cell u_decode_060 to NAND2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_061 to NOR2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_062 to INV_X1.
+[Yosys] INFO: Mapped decode cell u_decode_063 to AOI21_X1.
+[Yosys] INFO: Mapped decode cell u_decode_064 to NAND2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_065 to NOR2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_066 to INV_X1.
+[Yosys] INFO: Mapped decode cell u_decode_067 to AOI21_X1.
+[Yosys] INFO: Mapped decode cell u_decode_068 to NAND2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_069 to NOR2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_070 to INV_X1.
+[Yosys] INFO: Mapped decode cell u_decode_071 to AOI21_X1.
+[Yosys] INFO: Mapped decode cell u_decode_072 to NAND2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_073 to NOR2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_074 to INV_X1.
+[Yosys] INFO: Mapped decode cell u_decode_075 to AOI21_X1.
+[Yosys] INFO: Mapped decode cell u_decode_076 to NAND2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_077 to NOR2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_078 to INV_X1.
+[Yosys] INFO: Mapped decode cell u_decode_079 to AOI21_X1.
+[Yosys] INFO: Mapped decode cell u_decode_080 to NAND2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_081 to NOR2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_082 to INV_X1.
+[Yosys] INFO: Mapped decode cell u_decode_083 to AOI21_X1.
+[Yosys] INFO: Mapped decode cell u_decode_084 to NAND2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_085 to NOR2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_086 to INV_X1.
+[Yosys] INFO: Mapped decode cell u_decode_087 to AOI21_X1.
+[Yosys] INFO: Mapped decode cell u_decode_088 to NAND2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_089 to NOR2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_090 to INV_X1.
+[Yosys] INFO: Mapped decode cell u_decode_091 to AOI21_X1.
+[Yosys] INFO: Mapped decode cell u_decode_092 to NAND2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_093 to NOR2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_094 to INV_X1.
+[Yosys] INFO: Mapped decode cell u_decode_095 to AOI21_X1.
+[Yosys] INFO: Mapped decode cell u_decode_096 to NAND2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_097 to NOR2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_098 to INV_X1.
+[Yosys] INFO: Mapped decode cell u_decode_099 to AOI21_X1.
+[Yosys] INFO: Mapped decode cell u_decode_100 to NAND2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_101 to NOR2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_102 to INV_X1.
+[Yosys] INFO: Mapped decode cell u_decode_103 to AOI21_X1.
+[Yosys] INFO: Mapped decode cell u_decode_104 to NAND2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_105 to NOR2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_106 to INV_X1.
+[Yosys] INFO: Mapped decode cell u_decode_107 to AOI21_X1.
+[Yosys] INFO: Mapped decode cell u_decode_108 to NAND2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_109 to NOR2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_110 to INV_X1.
+[Yosys] INFO: Mapped decode cell u_decode_111 to AOI21_X1.
+[Yosys] INFO: Mapped decode cell u_decode_112 to NAND2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_113 to NOR2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_114 to INV_X1.
+[Yosys] INFO: Mapped decode cell u_decode_115 to AOI21_X1.
+[Yosys] INFO: Mapped decode cell u_decode_116 to NAND2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_117 to NOR2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_118 to INV_X1.
+[Yosys] INFO: Mapped decode cell u_decode_119 to AOI21_X1.
+[Yosys] INFO: Mapped decode cell u_decode_120 to NAND2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_121 to NOR2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_122 to INV_X1.
+[Yosys] INFO: Mapped decode cell u_decode_123 to AOI21_X1.
+[Yosys] INFO: Mapped decode cell u_decode_124 to NAND2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_125 to NOR2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_126 to INV_X1.
+[Yosys] INFO: Mapped decode cell u_decode_127 to AOI21_X1.
+[Yosys] INFO: Mapped decode cell u_decode_128 to NAND2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_129 to NOR2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_130 to INV_X1.
+[Yosys] INFO: Mapped decode cell u_decode_131 to AOI21_X1.
+[Yosys] INFO: Mapped decode cell u_decode_132 to NAND2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_133 to NOR2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_134 to INV_X1.
+[Yosys] INFO: Mapped decode cell u_decode_135 to AOI21_X1.
+[Yosys] INFO: Mapped decode cell u_decode_136 to NAND2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_137 to NOR2_X1.
+[Yosys] INFO: Mapped decode cell u_decode_138 to INV_X1.
+[Yosys] INFO: Mapped decode cell u_decode_139 to AOI21_X1.
+[Yosys] INFO: Mapped decode cell u_decode_140 to NAND2_X1.
+[Yosys] INFO: Writing packet_counter_netlist.v.
+[OpenROAD] INFO: Opening the mapped netlist and loading the cell library.
+[OpenROAD] WARNING: No parasitics file was specified; estimated wire delays are used.
+[OpenROAD] INFO: Reading constraints/packet_counter.sdc.
+[OpenROAD] ERROR: No port matched debug_clk on line 27 of packet_counter.sdc.
+[OpenROAD] INFO: Skipping the invalid debug clock constraint; continuing diagnostics for clk.
+[OpenROAD] INFO: Created clock clk with a period of 4.00 ns.
+[OpenROAD] WARNING: Input test_mode has no input delay constraint.
+[OpenROAD] INFO: Linking timing arcs.
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_001 (BUF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_002 (AND2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_003 (OR2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_004 (DFF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_005 (BUF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_006 (AND2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_007 (OR2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_008 (DFF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_009 (BUF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_010 (AND2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_011 (OR2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_012 (DFF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_013 (BUF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_014 (AND2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_015 (OR2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_016 (DFF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_017 (BUF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_018 (AND2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_019 (OR2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_020 (DFF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_021 (BUF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_022 (AND2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_023 (OR2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_024 (DFF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_025 (BUF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_026 (AND2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_027 (OR2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_028 (DFF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_029 (BUF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_030 (AND2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_031 (OR2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_032 (DFF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_033 (BUF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_034 (AND2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_035 (OR2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_036 (DFF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_037 (BUF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_038 (AND2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_039 (OR2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_040 (DFF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_041 (BUF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_042 (AND2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_043 (OR2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_044 (DFF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_045 (BUF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_046 (AND2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_047 (OR2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_048 (DFF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_049 (BUF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_050 (AND2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_051 (OR2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_052 (DFF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_053 (BUF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_054 (AND2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_055 (OR2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_056 (DFF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_057 (BUF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_058 (AND2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_059 (OR2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_060 (DFF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_061 (BUF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_062 (AND2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_063 (OR2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_064 (DFF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_065 (BUF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_066 (AND2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_067 (OR2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_068 (DFF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_069 (BUF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_070 (AND2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_071 (OR2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_072 (DFF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_073 (BUF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_074 (AND2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_075 (OR2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_076 (DFF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_077 (BUF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_078 (AND2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_079 (OR2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_080 (DFF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_081 (BUF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_082 (AND2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_083 (OR2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_084 (DFF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_085 (BUF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_086 (AND2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_087 (OR2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_088 (DFF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_089 (BUF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_090 (AND2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_091 (OR2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_092 (DFF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_093 (BUF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_094 (AND2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_095 (OR2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_096 (DFF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_097 (BUF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_098 (AND2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_099 (OR2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_100 (DFF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_101 (BUF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_102 (AND2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_103 (OR2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_104 (DFF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_105 (BUF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_106 (AND2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_107 (OR2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_108 (DFF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_109 (BUF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_110 (AND2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_111 (OR2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_112 (DFF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_113 (BUF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_114 (AND2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_115 (OR2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_116 (DFF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_117 (BUF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_118 (AND2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_119 (OR2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_120 (DFF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_121 (BUF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_122 (AND2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_123 (OR2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_124 (DFF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_125 (BUF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_126 (AND2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_127 (OR2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_128 (DFF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_129 (BUF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_130 (AND2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_131 (OR2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_132 (DFF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_133 (BUF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_134 (AND2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_135 (OR2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_136 (DFF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_137 (BUF_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_138 (AND2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_139 (OR2_X1).
+[OpenROAD] INFO: Linked timing arcs for instance u_logic_140 (DFF_X1).
+[OpenROAD] INFO: Updating arrival and required times for the clk path group.
+[OpenROAD] WARNING: Output probe_status has no output delay constraint.
+[OpenROAD] INFO: Estimated delay on net n_001: 0.078 ns.
+[OpenROAD] INFO: Estimated delay on net n_002: 0.095 ns.
+[OpenROAD] INFO: Estimated delay on net n_003: 0.112 ns.
+[OpenROAD] INFO: Estimated delay on net n_004: 0.129 ns.
+[OpenROAD] INFO: Estimated delay on net n_005: 0.146 ns.
+[OpenROAD] INFO: Estimated delay on net n_006: 0.163 ns.
+[OpenROAD] INFO: Estimated delay on net n_007: 0.180 ns.
+[OpenROAD] INFO: Estimated delay on net n_008: 0.197 ns.
+[OpenROAD] INFO: Estimated delay on net n_009: 0.214 ns.
+[OpenROAD] INFO: Estimated delay on net n_010: 0.231 ns.
+[OpenROAD] INFO: Estimated delay on net n_011: 0.248 ns.
+[OpenROAD] INFO: Estimated delay on net n_012: 0.265 ns.
+[OpenROAD] INFO: Estimated delay on net n_013: 0.282 ns.
+[OpenROAD] INFO: Estimated delay on net n_014: 0.299 ns.
+[OpenROAD] INFO: Estimated delay on net n_015: 0.316 ns.
+[OpenROAD] INFO: Estimated delay on net n_016: 0.333 ns.
+[OpenROAD] INFO: Estimated delay on net n_017: 0.350 ns.
+[OpenROAD] INFO: Estimated delay on net n_018: 0.367 ns.
+[OpenROAD] INFO: Estimated delay on net n_019: 0.384 ns.
+[OpenROAD] INFO: Estimated delay on net n_020: 0.401 ns.
+[OpenROAD] INFO: Estimated delay on net n_021: 0.418 ns.
+[OpenROAD] INFO: Estimated delay on net n_022: 0.435 ns.
+[OpenROAD] INFO: Estimated delay on net n_023: 0.452 ns.
+[OpenROAD] INFO: Estimated delay on net n_024: 0.469 ns.
+[OpenROAD] INFO: Estimated delay on net n_025: 0.486 ns.
+[OpenROAD] INFO: Estimated delay on net n_026: 0.503 ns.
+[OpenROAD] INFO: Estimated delay on net n_027: 0.520 ns.
+[OpenROAD] INFO: Estimated delay on net n_028: 0.537 ns.
+[OpenROAD] INFO: Estimated delay on net n_029: 0.554 ns.
+[OpenROAD] INFO: Estimated delay on net n_030: 0.571 ns.
+[OpenROAD] INFO: Estimated delay on net n_031: 0.069 ns.
+[OpenROAD] INFO: Estimated delay on net n_032: 0.086 ns.
+[OpenROAD] INFO: Estimated delay on net n_033: 0.103 ns.
+[OpenROAD] INFO: Estimated delay on net n_034: 0.120 ns.
+[OpenROAD] INFO: Estimated delay on net n_035: 0.137 ns.
+[OpenROAD] INFO: Estimated delay on net n_036: 0.154 ns.
+[OpenROAD] INFO: Estimated delay on net n_037: 0.171 ns.
+[OpenROAD] INFO: Estimated delay on net n_038: 0.188 ns.
+[OpenROAD] INFO: Estimated delay on net n_039: 0.205 ns.
+[OpenROAD] INFO: Estimated delay on net n_040: 0.222 ns.
+[OpenROAD] INFO: Estimated delay on net n_041: 0.239 ns.
+[OpenROAD] INFO: Estimated delay on net n_042: 0.256 ns.
+[OpenROAD] INFO: Estimated delay on net n_043: 0.273 ns.
+[OpenROAD] INFO: Estimated delay on net n_044: 0.290 ns.
+[OpenROAD] INFO: Estimated delay on net n_045: 0.307 ns.
+[OpenROAD] INFO: Estimated delay on net n_046: 0.324 ns.
+[OpenROAD] INFO: Estimated delay on net n_047: 0.341 ns.
+[OpenROAD] INFO: Estimated delay on net n_048: 0.358 ns.
+[OpenROAD] INFO: Estimated delay on net n_049: 0.375 ns.
+[OpenROAD] INFO: Estimated delay on net n_050: 0.392 ns.
+[OpenROAD] INFO: Estimated delay on net n_051: 0.409 ns.
+[OpenROAD] INFO: Estimated delay on net n_052: 0.426 ns.
+[OpenROAD] INFO: Estimated delay on net n_053: 0.443 ns.
+[OpenROAD] INFO: Estimated delay on net n_054: 0.460 ns.
+[OpenROAD] INFO: Estimated delay on net n_055: 0.477 ns.
+[OpenROAD] INFO: Estimated delay on net n_056: 0.494 ns.
+[OpenROAD] INFO: Estimated delay on net n_057: 0.511 ns.
+[OpenROAD] INFO: Estimated delay on net n_058: 0.528 ns.
+[OpenROAD] INFO: Estimated delay on net n_059: 0.545 ns.
+[OpenROAD] INFO: Estimated delay on net n_060: 0.562 ns.
+[OpenROAD] INFO: Estimated delay on net n_061: 0.579 ns.
+[OpenROAD] INFO: Estimated delay on net n_062: 0.077 ns.
+[OpenROAD] INFO: Estimated delay on net n_063: 0.094 ns.
+[OpenROAD] INFO: Estimated delay on net n_064: 0.111 ns.
+[OpenROAD] INFO: Estimated delay on net n_065: 0.128 ns.
+[OpenROAD] INFO: Estimated delay on net n_066: 0.145 ns.
+[OpenROAD] INFO: Estimated delay on net n_067: 0.162 ns.
+[OpenROAD] INFO: Estimated delay on net n_068: 0.179 ns.
+[OpenROAD] INFO: Estimated delay on net n_069: 0.196 ns.
+[OpenROAD] INFO: Estimated delay on net n_070: 0.213 ns.
+[OpenROAD] INFO: Estimated delay on net n_071: 0.230 ns.
+[OpenROAD] INFO: Estimated delay on net n_072: 0.247 ns.
+[OpenROAD] INFO: Estimated delay on net n_073: 0.264 ns.
+[OpenROAD] INFO: Estimated delay on net n_074: 0.281 ns.
+[OpenROAD] INFO: Estimated delay on net n_075: 0.298 ns.
+[OpenROAD] INFO: Estimated delay on net n_076: 0.315 ns.
+[OpenROAD] INFO: Estimated delay on net n_077: 0.332 ns.
+[OpenROAD] INFO: Estimated delay on net n_078: 0.349 ns.
+[OpenROAD] INFO: Estimated delay on net n_079: 0.366 ns.
+[OpenROAD] INFO: Estimated delay on net n_080: 0.383 ns.
+[OpenROAD] INFO: Estimated delay on net n_081: 0.400 ns.
+[OpenROAD] INFO: Estimated delay on net n_082: 0.417 ns.
+[OpenROAD] INFO: Estimated delay on net n_083: 0.434 ns.
+[OpenROAD] INFO: Estimated delay on net n_084: 0.451 ns.
+[OpenROAD] INFO: Estimated delay on net n_085: 0.468 ns.
+[OpenROAD] INFO: Estimated delay on net n_086: 0.485 ns.
+[OpenROAD] INFO: Estimated delay on net n_087: 0.502 ns.
+[OpenROAD] INFO: Estimated delay on net n_088: 0.519 ns.
+[OpenROAD] INFO: Estimated delay on net n_089: 0.536 ns.
+[OpenROAD] INFO: Estimated delay on net n_090: 0.553 ns.
+[OpenROAD] INFO: Estimated delay on net n_091: 0.570 ns.
+[OpenROAD] INFO: Estimated delay on net n_092: 0.068 ns.
+[OpenROAD] INFO: Estimated delay on net n_093: 0.085 ns.
+[OpenROAD] INFO: Estimated delay on net n_094: 0.102 ns.
+[OpenROAD] INFO: Estimated delay on net n_095: 0.119 ns.
+[OpenROAD] INFO: Estimated delay on net n_096: 0.136 ns.
+[OpenROAD] INFO: Estimated delay on net n_097: 0.153 ns.
+[OpenROAD] INFO: Estimated delay on net n_098: 0.170 ns.
+[OpenROAD] INFO: Estimated delay on net n_099: 0.187 ns.
+[OpenROAD] INFO: Estimated delay on net n_100: 0.204 ns.
+[OpenROAD] INFO: Estimated delay on net n_101: 0.221 ns.
+[OpenROAD] INFO: Estimated delay on net n_102: 0.238 ns.
+[OpenROAD] INFO: Estimated delay on net n_103: 0.255 ns.
+[OpenROAD] INFO: Estimated delay on net n_104: 0.272 ns.
+[OpenROAD] INFO: Estimated delay on net n_105: 0.289 ns.
+[OpenROAD] INFO: Estimated delay on net n_106: 0.306 ns.
+[OpenROAD] INFO: Estimated delay on net n_107: 0.323 ns.
+[OpenROAD] INFO: Estimated delay on net n_108: 0.340 ns.
+[OpenROAD] INFO: Estimated delay on net n_109: 0.357 ns.
+[OpenROAD] INFO: Estimated delay on net n_110: 0.374 ns.
+[OpenROAD] INFO: Estimated delay on net n_111: 0.391 ns.
+[OpenROAD] INFO: Estimated delay on net n_112: 0.408 ns.
+[OpenROAD] INFO: Estimated delay on net n_113: 0.425 ns.
+[OpenROAD] INFO: Estimated delay on net n_114: 0.442 ns.
+[OpenROAD] INFO: Estimated delay on net n_115: 0.459 ns.
+[OpenROAD] INFO: Estimated delay on net n_116: 0.476 ns.
+[OpenROAD] INFO: Estimated delay on net n_117: 0.493 ns.
+[OpenROAD] INFO: Estimated delay on net n_118: 0.510 ns.
+[OpenROAD] INFO: Estimated delay on net n_119: 0.527 ns.
+[OpenROAD] INFO: Estimated delay on net n_120: 0.544 ns.
+[OpenROAD] INFO: Estimated delay on net n_121: 0.561 ns.
+[OpenROAD] INFO: Estimated delay on net n_122: 0.578 ns.
+[OpenROAD] INFO: Estimated delay on net n_123: 0.076 ns.
+[OpenROAD] INFO: Estimated delay on net n_124: 0.093 ns.
+[OpenROAD] INFO: Estimated delay on net n_125: 0.110 ns.
+[OpenROAD] INFO: Estimated delay on net n_126: 0.127 ns.
+[OpenROAD] INFO: Estimated delay on net n_127: 0.144 ns.
+[OpenROAD] INFO: Estimated delay on net n_128: 0.161 ns.
+[OpenROAD] INFO: Estimated delay on net n_129: 0.178 ns.
+[OpenROAD] INFO: Estimated delay on net n_130: 0.195 ns.
+[OpenROAD] INFO: Estimated delay on net n_131: 0.212 ns.
+[OpenROAD] INFO: Estimated delay on net n_132: 0.229 ns.
+[OpenROAD] INFO: Estimated delay on net n_133: 0.246 ns.
+[OpenROAD] INFO: Estimated delay on net n_134: 0.263 ns.
+[OpenROAD] INFO: Estimated delay on net n_135: 0.280 ns.
+[OpenROAD] INFO: Estimated delay on net n_136: 0.297 ns.
+[OpenROAD] INFO: Estimated delay on net n_137: 0.314 ns.
+[OpenROAD] INFO: Estimated delay on net n_138: 0.331 ns.
+[OpenROAD] INFO: Estimated delay on net n_139: 0.348 ns.
+[OpenROAD] INFO: Estimated delay on net n_140: 0.365 ns.
+[OpenROAD] INFO: Estimated delay on net n_141: 0.382 ns.
+[OpenROAD] INFO: Estimated delay on net n_142: 0.399 ns.
+[OpenROAD] INFO: Estimated delay on net n_143: 0.416 ns.
+[OpenROAD] INFO: Estimated delay on net n_144: 0.433 ns.
+[OpenROAD] INFO: Estimated delay on net n_145: 0.450 ns.
+[OpenROAD] INFO: Estimated delay on net n_146: 0.467 ns.
+[OpenROAD] INFO: Estimated delay on net n_147: 0.484 ns.
+[OpenROAD] INFO: Estimated delay on net n_148: 0.501 ns.
+[OpenROAD] INFO: Estimated delay on net n_149: 0.518 ns.
+[OpenROAD] INFO: Estimated delay on net n_150: 0.535 ns.
+[OpenROAD] INFO: Estimated delay on net n_151: 0.552 ns.
+[OpenROAD] INFO: Estimated delay on net n_152: 0.569 ns.
+[OpenROAD] INFO: Estimated delay on net n_153: 0.067 ns.
+[OpenROAD] INFO: Estimated delay on net n_154: 0.084 ns.
+[OpenROAD] INFO: Estimated delay on net n_155: 0.101 ns.
+[OpenROAD] INFO: Estimated delay on net n_156: 0.118 ns.
+[OpenROAD] INFO: Estimated delay on net n_157: 0.135 ns.
+[OpenROAD] INFO: Estimated delay on net n_158: 0.152 ns.
+[OpenROAD] INFO: Estimated delay on net n_159: 0.169 ns.
+[OpenROAD] INFO: Estimated delay on net n_160: 0.186 ns.
+[OpenROAD] INFO: Estimated delay on net n_161: 0.203 ns.
+[OpenROAD] INFO: Estimated delay on net n_162: 0.220 ns.
+[OpenROAD] INFO: Estimated delay on net n_163: 0.237 ns.
+[OpenROAD] INFO: Estimated delay on net n_164: 0.254 ns.
+[OpenROAD] INFO: Estimated delay on net n_165: 0.271 ns.
+[OpenROAD] INFO: Estimated delay on net n_166: 0.288 ns.
+[OpenROAD] INFO: Estimated delay on net n_167: 0.305 ns.
+[OpenROAD] INFO: Estimated delay on net n_168: 0.322 ns.
+[OpenROAD] INFO: Estimated delay on net n_169: 0.339 ns.
+[OpenROAD] INFO: Estimated delay on net n_170: 0.356 ns.
+[OpenROAD] INFO: Estimated delay on net n_171: 0.373 ns.
+[OpenROAD] INFO: Estimated delay on net n_172: 0.390 ns.
+[OpenROAD] INFO: Estimated delay on net n_173: 0.407 ns.
+[OpenROAD] INFO: Estimated delay on net n_174: 0.424 ns.
+[OpenROAD] INFO: Estimated delay on net n_175: 0.441 ns.
+[OpenROAD] INFO: Estimated delay on net n_176: 0.458 ns.
+[OpenROAD] INFO: Estimated delay on net n_177: 0.475 ns.
+[OpenROAD] INFO: Estimated delay on net n_178: 0.492 ns.
+[OpenROAD] INFO: Estimated delay on net n_179: 0.509 ns.
+[OpenROAD] INFO: Estimated delay on net n_180: 0.526 ns.
+[OpenROAD] INFO: Estimated delay on net n_181: 0.543 ns.
+[OpenROAD] INFO: Estimated delay on net n_182: 0.560 ns.
+[OpenROAD] INFO: Estimated delay on net n_183: 0.577 ns.
+[OpenROAD] INFO: Estimated delay on net n_184: 0.075 ns.
+[OpenROAD] INFO: Estimated delay on net n_185: 0.092 ns.
+[OpenROAD] INFO: Estimated delay on net n_186: 0.109 ns.
+[OpenROAD] INFO: Estimated delay on net n_187: 0.126 ns.
+[OpenROAD] INFO: Estimated delay on net n_188: 0.143 ns.
+[OpenROAD] INFO: Estimated delay on net n_189: 0.160 ns.
+[OpenROAD] INFO: Estimated delay on net n_190: 0.177 ns.
+[OpenROAD] INFO: Estimated delay on net n_191: 0.194 ns.
+[OpenROAD] INFO: Estimated delay on net n_192: 0.211 ns.
+[OpenROAD] INFO: Estimated delay on net n_193: 0.228 ns.
+[OpenROAD] INFO: Estimated delay on net n_194: 0.245 ns.
+[OpenROAD] INFO: Estimated delay on net n_195: 0.262 ns.
+[OpenROAD] INFO: Estimated delay on net n_196: 0.279 ns.
+[OpenROAD] INFO: Estimated delay on net n_197: 0.296 ns.
+[OpenROAD] INFO: Estimated delay on net n_198: 0.313 ns.
+[OpenROAD] INFO: Estimated delay on net n_199: 0.330 ns.
+[OpenROAD] INFO: Estimated delay on net n_200: 0.347 ns.
+[OpenROAD] INFO: Estimated delay on net n_201: 0.364 ns.
+[OpenROAD] INFO: Estimated delay on net n_202: 0.381 ns.
+[OpenROAD] INFO: Estimated delay on net n_203: 0.398 ns.
+[OpenROAD] INFO: Estimated delay on net n_204: 0.415 ns.
+[OpenROAD] INFO: Estimated delay on net n_205: 0.432 ns.
+[OpenROAD] INFO: Estimated delay on net n_206: 0.449 ns.
+[OpenROAD] INFO: Estimated delay on net n_207: 0.466 ns.
+[OpenROAD] INFO: Estimated delay on net n_208: 0.483 ns.
+[OpenROAD] INFO: Estimated delay on net n_209: 0.500 ns.
+[OpenROAD] INFO: Estimated delay on net n_210: 0.517 ns.
+[OpenROAD] INFO: Estimated delay on net n_211: 0.534 ns.
+[OpenROAD] INFO: Estimated delay on net n_212: 0.551 ns.
+[OpenROAD] INFO: Estimated delay on net n_213: 0.568 ns.
+[OpenROAD] INFO: Estimated delay on net n_214: 0.066 ns.
+[OpenROAD] INFO: Estimated delay on net n_215: 0.083 ns.
+[OpenROAD] INFO: Estimated delay on net n_216: 0.100 ns.
+[OpenROAD] INFO: Estimated delay on net n_217: 0.117 ns.
+[OpenROAD] INFO: Estimated delay on net n_218: 0.134 ns.
+[OpenROAD] INFO: Estimated delay on net n_219: 0.151 ns.
+[OpenROAD] INFO: Estimated delay on net n_220: 0.168 ns.
+[OpenROAD] WARNING: Timing paths that use debug_clk are not checked.
+[OpenROAD] INFO: Reporting setup paths for the clk path group.
+Startpoint: u_logic_004/Q (rising edge of clk)
+Endpoint: u_logic_116/D (rising edge of clk)
+Path group: clk
+Path type: max
+data arrival time 4.30
+data required time 3.88
+slack (VIOLATED) -0.42
+[OpenROAD] ERROR: Setup timing failed for path group clk.
+[OpenROAD] INFO: Setup timing summary (ns).
+wns -0.42
+tns -2.31
+[OpenROAD] INFO: Timing diagnostics complete.
+End of practice log.

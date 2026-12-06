@@ -1,0 +1,4 @@
+Practice log: Verilog simulation
+alu_tb: PASS
+counter_tb: PASS
+mux2_tb: PASS
