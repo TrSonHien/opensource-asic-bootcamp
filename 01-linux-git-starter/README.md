@@ -13,6 +13,25 @@ Sort files, search a tool log, and run a script from an archive. You don't need 
 - [ ] Open Terminal and run `git --version`. If Git is missing on Ubuntu, run `sudo apt update`, then `sudo apt install git`. Use `sudo` for installation only, not for the labs.
 - [ ] Set up GitHub SSH access, clone the repository, and switch to your student branch.
 
+## 🔀 Stage 0: Git & GitHub Essentials (Watch Before Submitting Lab 01)
+
+Watch the five required lessons below from the [TITV Git & GitHub playlist](http://www.youtube.com/playlist?list=PLyxSzL3F7485Xgn7novgNxnou8QU6i485) before submitting Lab 01. Practice in the Linux terminal.
+
+| Lesson | What to focus on |
+| --- | --- |
+| [Lesson 01: Introduction to Git](http://www.youtube.com/watch?v=beuKZ9PW_rI) | Learn how version control records changes so you can review what changed over time. |
+| [Lesson 02: Installing & Configuring Git](http://www.youtube.com/watch?v=4FjgUp0zgcM) | Follow the Linux setup. Use the `git config` commands in the SSH setup below to set your commit name and email. |
+| [Lesson 06: Core Git Commands (`add`, `commit`, `status`, `diff`, `log`)](http://www.youtube.com/watch?v=vdoQnOjOhiQ) | Practice saving changes, checking what's changed, and reviewing your commit history. |
+| [Lesson 11: Working with Git Branches](http://www.youtube.com/watch?v=7YvAs3RrDng) | Learn to create and switch to your personal `student/<name>` branch. |
+| [Lesson 20: Pushing Projects to GitHub](http://www.youtube.com/watch?v=q6AxUo-xnx4) | Learn how to send your local commits to GitHub and submit your labs. |
+| **Optional:** [Lesson 22: Creating Pull Requests](http://www.youtube.com/watch?v=1lEG3eQe9x4) | See how to ask your mentor to review your changes in a pull request. |
+
+> [!TIP]
+> Skip Lesson 03: it repeats file and folder commands covered in the Linux lessons. Skip Git GUI tools, including GitHub Desktop and the Git controls in VS Code. Use the terminal for Git in this module.
+
+> [!IMPORTANT]
+> Follow the [Git submission workflow](../README.md#git-submission-workflow) for this repository, even if a video uses a different branch. Push only to `student/<name>`, never to `main`.
+
 ## 🔑 GitHub SSH setup
 
 SSH lets GitHub recognize your computer using two files: a public key you add to GitHub and a private key that stays on your computer.
